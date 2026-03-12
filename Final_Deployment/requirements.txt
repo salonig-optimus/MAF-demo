@@ -1,0 +1,10 @@
+agent-framework==1.0.0rc3
+azure-identity>=1.16.0
+python-dotenv>=1.0.0
+
+# requires-python = ">=3.11"
+microsoft-agents-hosting-aiohttp
+microsoft-agents-hosting-core
+microsoft-agents-authentication-msal
+microsoft-agents-activity
+aiohttp

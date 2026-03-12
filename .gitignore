@@ -1,0 +1,5 @@
+.DS_Store
+.env
+.envBOT
+__pycache__/
+manifest.zip
